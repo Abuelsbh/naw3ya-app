@@ -73,8 +73,7 @@ export default function AboutPage() {
             <div>
               <h3 className="text-base font-bold text-theme-dark">تحت إشراف:</h3>
               <ul className="mt-3 space-y-2 text-base font-medium text-theme-dark/92">
-                <li>أ.د / أمل حسان</li>
-                <li>أ.د / محمد عادل</li>
+                <li>د / هبة الله أحمد</li>
               </ul>
             </div>
           </div>
